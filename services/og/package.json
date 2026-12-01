@@ -10,7 +10,7 @@
     "deploy": "wrangler deploy"
   },
   "dependencies": {
-    "@cloudflare/puppeteer": "^1.4.0",
+    "@cloudflare/puppeteer": "^2.0.1",
     "@g1t/contracts": "*",
     "@resvg/resvg-wasm": "^2.6.2",
     "satori": "0.33.5"
