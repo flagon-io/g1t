@@ -1,12 +1,10 @@
 # g1t
 
-> **g1t has shut down.** The experiment is over. Until November 30, 2026,
-> g1t.sh serves `git clone` and `git fetch` and nothing else: pushes are
-> refused, and the site, API, MCP server, workflows, security scans,
-> version updates, packages and g1t.page deployments are gone. After that,
-> g1t and everything on it is deleted. What runs now is
-> [apps/sunset](apps/sunset/src/index.ts) in front of the repos and
-> identity services. The code below stays here, MIT-licensed, as it was.
+> **g1t has shut down.** It stopped taking changes on October 28, 2026,
+> and on December 1, 2026 every repository and account on it was deleted.
+> g1t.sh now shows only a goodbye page, served by
+> [apps/sunset](apps/sunset/src/index.ts). The code below stays here,
+> MIT-licensed, as it was.
 
 **Git tracks changes. g1t coordinates change.**
 
